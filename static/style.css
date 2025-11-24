@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px; /* Ajuste para el formulario */
+    text-align: center;
+}
+
+/* Estilos específicos para el menú principal */
+.main-menu-container {
+    display: flex;
+    flex-direction: row; /* Para ponerlos lado a lado */
+    gap: 20px;
+    max-width: 600px;
+    width: 100%;
+    justify-content: center;
+}
+
+/* Estilo base para botones */
+.button {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 50px 0; /* Para que sea cuadrado/grande */
+    border-radius: 9px;
+    transition: opacity 0.3s;
+    text-align: center;
+}
+
+.button:hover {
+    opacity: 0.80;
+}
+
+/* Colores solicitados para el menú */
+.magenta {
+    background-color: #9c27b0; /* Púrpura/Magenta */
+}
+
+.lime {
+    background-color: #8bc34a; /* Verde Lima */
+}
+
+/* Estilos de Formulario y Resultados (Generales) */
+label {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: normal;
+    font-size: 0.9em;
+}
+
+input[type="text"], input[type="number"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    width: 100%;
+}
+
+.results {
+    margin-top: 20px;
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+    text-align: left;
+}
+
+.results p {
+    font-size: 1em;
+    margin: 5px 0;
+}
+
+.auth-message {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}

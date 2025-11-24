@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2: Inicio de Sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Inicio de sesión</h2>
+        <form method="POST" action="{{ url_for('ejercicio2') }}">
+
+            <label for="usuario">Ingresa tu nombre</label>
+            <input type="text" id="usuario" name="usuario" required value="{{ usuario_val if usuario_val is defined else '' }}">
+
+            <label for="contrasena">Ingresa tu contraseña</label>
+            <input type="password" id="contrasena" name="contrasena" required>
+
+            <button type="submit">Verificar</button>
+        </form>
+
+        {% if mensaje is defined %}
+            <div class="results">
+                <p class="auth-message">{{ mensaje }}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
